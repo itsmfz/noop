@@ -15,11 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="#keeping-noop-alive">♥&nbsp;Support</a> ·
-  <a href="#download">⬇&nbsp;Download</a> ·
-  <a href="#features">Features</a> ·
-  <a href="docs/PROTOCOL.md">Protocol</a> ·
-  <a href="mailto:thenoopapp@gmail.com">Contact</a>
+  <a href="#features">Features</a> · <a href="#platform-status">Platforms</a> · <a href="#quickstart-macos">Quick start</a> · <a href="#architecture">Architecture</a> · <a href="#privacy">Privacy</a> · <a href="#attribution">Attribution</a>
+</p>
+
+> **Fork of [muftiarfan/noop](https://github.com/muftiarfan/noop).** The artwork, support links and product documentation belong to the upstream project. See its [releases](https://github.com/muftiarfan/noop/releases) for builds.
+
+<p align="center">
+  <a href="#keeping-noop-alive">Support</a> · <a href="#download">Download</a> · <a href="docs/PROTOCOL.md">Protocol</a> · <a href="mailto:thenoopapp@gmail.com">Contact</a>
 </p>
 
 ---
